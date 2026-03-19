@@ -1,0 +1,72 @@
+/* Full screen center */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Form box */
+.form {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Heading */
+.form h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input fields */
+.input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Input focus effect */
+.input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+/* Button */
+.button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* Button hover */
+.button:hover {
+  background: #5a67d8;
+}
+
+/* Optional: small text */
+.link {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.link span {
+  color: #667eea;
+  cursor: pointer;
+  font-weight: bold;
+}
