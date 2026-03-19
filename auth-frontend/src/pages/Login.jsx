@@ -39,6 +39,10 @@ return (
       <button className="button" onClick={handleLogin}>
         Login
       </button>
+
+       <p className="link"> Don't have an account?
+        <span onClick={() => navigate("/signup")}>Signup</span>
+      </p>
     </div>
   </div>
 );
